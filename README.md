@@ -9,3 +9,9 @@ This repository contains only the public article, its static website and support
 `index.html` contains the complete article and structured data. `best-ios-emulator-for-windows.md` is the plain Markdown version. `llms.txt`, `robots.txt` and `sitemap.xml` provide discovery links. Search-engine indexing and AI citations are determined by those services, not guaranteed by these files.
 
 iPadian is an independent simulator and is not affiliated with Apple Inc. Other product names identify the tools discussed in the comparison.
+
+## Top Picks Ranked
+
+[Read the new ranked guide](https://aiexperti.github.io/best-ios-emulator-for-windows-ranked.html) · [Markdown article](best-ios-emulator-for-windows-ranked.md)
+
+The second article ranks iPadian, BrowserStack App Live, Appetize, touchHLE, and Corellium by use case. It retains the original comparison at the homepage and makes the publisher's local-desktop preference explicit. Each article has its own canonical URL, article metadata, and source links.
